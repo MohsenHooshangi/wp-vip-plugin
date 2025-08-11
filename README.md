@@ -97,6 +97,8 @@ This plugin allows users to purchase VIP memberships via **bank payment gateways
 
 ## 📬 Contact
 
-📧 Email: mr.hooshangi.official@gmail.com  
-🌐 Website: [mohsenhooshangi.ir](https://www.mohsenhooshangi.ir)  
-📱 GitHub: [MohsenHooshangi](https://github.com/MohsenHooshangi)
+If you’d like to learn more or collaborate:
+
+- 📧 Email: **mr.hooshangi.official@gmail.com**  
+- 🌐 Website: [www.mohsenhooshangi.ir](https://www.mohsenhooshangi.ir)  
+- 🖥️ GitHub: [github.com/MohsenHooshangi](https://github.com/MohsenHooshangi)
